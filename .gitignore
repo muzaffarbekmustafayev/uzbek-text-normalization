@@ -1,0 +1,46 @@
+# ── Dependencies ──────────────────────────────────────────
+node_modules/
+.pnp
+.pnp.js
+
+# ── Next.js / build output ────────────────────────────────
+.next/
+out/
+dist/
+build/
+*.tsbuildinfo
+next-env.d.ts
+
+# ── Logs ──────────────────────────────────────────────────
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# ── Environment / secrets ─────────────────────────────────
+.env
+.env*
+!.env.example
+
+# ── Test / coverage ───────────────────────────────────────
+coverage/
+.vitest/
+
+# ── Editor / IDE ──────────────────────────────────────────
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# ── Claude / local agent settings ─────────────────────────
+.claude/settings.local.json
+
+# ── OS files ──────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ── Office / LibreOffice temp & lock files ────────────────
+~$*
+.~lock.*#

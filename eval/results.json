@@ -1,0 +1,287 @@
+{
+  "generatedAt": "2026-06-06T12:08:06.660Z",
+  "overall": {
+    "total": 154,
+    "exactMatch": 131,
+    "exactMatchRate": 0.8506493506493507,
+    "tokenAccuracy": 0.9129139259009389
+  },
+  "byCategory": {
+    "cardinal": {
+      "total": 22,
+      "exactMatch": 20,
+      "exactMatchRate": 0.9090909090909091,
+      "tokenAccuracy": 0.9829545454545454
+    },
+    "ordinal": {
+      "total": 16,
+      "exactMatch": 14,
+      "exactMatchRate": 0.875,
+      "tokenAccuracy": 0.8854166666666666
+    },
+    "date": {
+      "total": 14,
+      "exactMatch": 11,
+      "exactMatchRate": 0.7857142857142857,
+      "tokenAccuracy": 0.9459647495361782
+    },
+    "time": {
+      "total": 13,
+      "exactMatch": 12,
+      "exactMatchRate": 0.9230769230769231,
+      "tokenAccuracy": 0.9487179487179488
+    },
+    "currency": {
+      "total": 15,
+      "exactMatch": 13,
+      "exactMatchRate": 0.8666666666666667,
+      "tokenAccuracy": 0.9333333333333333
+    },
+    "percent": {
+      "total": 11,
+      "exactMatch": 9,
+      "exactMatchRate": 0.8181818181818182,
+      "tokenAccuracy": 0.8744588744588746
+    },
+    "abbrev": {
+      "total": 21,
+      "exactMatch": 19,
+      "exactMatchRate": 0.9047619047619048,
+      "tokenAccuracy": 0.9285714285714286
+    },
+    "roman": {
+      "total": 12,
+      "exactMatch": 11,
+      "exactMatchRate": 0.9166666666666666,
+      "tokenAccuracy": 0.9722222222222222
+    },
+    "orthography": {
+      "total": 12,
+      "exactMatch": 12,
+      "exactMatchRate": 1,
+      "tokenAccuracy": 1
+    },
+    "homograph": {
+      "total": 8,
+      "exactMatch": 8,
+      "exactMatchRate": 1,
+      "tokenAccuracy": 1
+    },
+    "range": {
+      "total": 5,
+      "exactMatch": 0,
+      "exactMatchRate": 0,
+      "tokenAccuracy": 0.1819047619047619
+    },
+    "phone": {
+      "total": 3,
+      "exactMatch": 0,
+      "exactMatchRate": 0,
+      "tokenAccuracy": 0.5083333333333333
+    },
+    "complex": {
+      "total": 2,
+      "exactMatch": 2,
+      "exactMatchRate": 1,
+      "tokenAccuracy": 1
+    }
+  },
+  "byLevel": {
+    "basic": {
+      "total": 125,
+      "exactMatch": 125,
+      "exactMatchRate": 1
+    },
+    "hard": {
+      "total": 29,
+      "exactMatch": 6,
+      "exactMatchRate": 0.20689655172413793
+    }
+  },
+  "failures": [
+    {
+      "id": "card-19",
+      "category": "cardinal",
+      "level": "hard",
+      "input": "Pi soni 3.14 ga teng.",
+      "expected": "Pi soni uch butun o'n to'rtga teng.",
+      "got": "Pi soni uch butun o'n to'rt ga teng."
+    },
+    {
+      "id": "card-20",
+      "category": "cardinal",
+      "level": "hard",
+      "input": "12 ta olma bor edi.",
+      "expected": "O'n ikkita olma bor edi.",
+      "got": "o'n ikkita olma bor edi."
+    },
+    {
+      "id": "ord-14",
+      "category": "ordinal",
+      "level": "hard",
+      "input": "2-3-sinf o'quvchilari keldi.",
+      "expected": "ikkinchi uchinchi sinf o'quvchilari keldi.",
+      "got": "ikkinchiuchinchi sinf o'quvchilari keldi."
+    },
+    {
+      "id": "ord-15",
+      "category": "ordinal",
+      "level": "hard",
+      "input": "Bu XX-XXI asrlar merosi.",
+      "expected": "Bu yigirmanchi yigirma birinchi asrlar merosi.",
+      "got": "Bu XX-yigirma birinchi asrlar merosi."
+    },
+    {
+      "id": "date-11",
+      "category": "date",
+      "level": "hard",
+      "input": "Qonun 01.01.2000 yildan kuchga kiradi.",
+      "expected": "Qonun birinchi yanvar ikki ming yildan kuchga kiradi.",
+      "got": "Qonun birinchi yanvar ikki minginchi yil kuchga kiradi."
+    },
+    {
+      "id": "date-12",
+      "category": "date",
+      "level": "hard",
+      "input": "Bu 2020-yilda sodir bo'ldi.",
+      "expected": "Bu ikki ming yigirmanchi yilda sodir bo'ldi.",
+      "got": "Bu ikki ming yigirmanchi yil sodir bo'ldi."
+    },
+    {
+      "id": "date-13",
+      "category": "date",
+      "level": "hard",
+      "input": "Hujjat 15.08.2024 da imzolandi.",
+      "expected": "Hujjat o'n beshinchi avgust ikki ming yigirma to'rt yilda imzolandi.",
+      "got": "Hujjat o'n beshinchi avgust ikki ming yigirma to'rtinchi yil da imzolandi."
+    },
+    {
+      "id": "time-12",
+      "category": "time",
+      "level": "hard",
+      "input": "Tadbir 14:30-15:45 oralig'ida.",
+      "expected": "Tadbir o'n to'rt o'ttizdan o'n besh qirq beshgacha oralig'ida.",
+      "got": "Tadbir o'n to'rt o'ttiz-o'n besh qirq beshoralig'ida."
+    },
+    {
+      "id": "cur-12",
+      "category": "currency",
+      "level": "hard",
+      "input": "Narxi 19.99$ edi.",
+      "expected": "Narxi o'n to'qqiz butun to'qson to'qqiz dollar edi.",
+      "got": "Narxi o'n to'qqiz.to'qson to'qqiz dollar edi."
+    },
+    {
+      "id": "cur-13",
+      "category": "currency",
+      "level": "hard",
+      "input": "Narxi $19.99 ko'rsatildi.",
+      "expected": "Narxi o'n to'qqiz butun to'qson to'qqiz dollar ko'rsatildi.",
+      "got": "Narxi o'n to'qqiz dollar.to'qson to'qqiz ko'rsatildi."
+    },
+    {
+      "id": "pct-09",
+      "category": "percent",
+      "level": "hard",
+      "input": "Inflyatsiya 2.5% ni tashkil etdi.",
+      "expected": "Inflyatsiya ikki butun besh foizni tashkil etdi.",
+      "got": "Inflyatsiya ikki.besh foizni tashkil etdi."
+    },
+    {
+      "id": "pct-10",
+      "category": "percent",
+      "level": "hard",
+      "input": "Xato 0.5% ga teng.",
+      "expected": "Xato nol butun besh foizga teng.",
+      "got": "Xato nol.besh foizga teng."
+    },
+    {
+      "id": "abbr-18",
+      "category": "abbrev",
+      "level": "hard",
+      "input": "Masofa 5km bo'ldi.",
+      "expected": "Masofa besh kilometr bo'ldi.",
+      "got": "Masofa 5km bo'ldi."
+    },
+    {
+      "id": "abbr-19",
+      "category": "abbrev",
+      "level": "hard",
+      "input": "Bugun prof.Karimov keldi.",
+      "expected": "Bugun professor Karimov keldi.",
+      "got": "Bugun professorKarimov keldi."
+    },
+    {
+      "id": "rom-11",
+      "category": "roman",
+      "level": "hard",
+      "input": "Pyotr I hukmronligi.",
+      "expected": "Pyotr birinchi hukmronligi.",
+      "got": "Pyotr I hukmronligi."
+    },
+    {
+      "id": "rng-01",
+      "category": "range",
+      "level": "hard",
+      "input": "Tadbirga 5-10 kishi keldi.",
+      "expected": "Tadbirga beshdan o'ngacha kishi keldi.",
+      "got": "Tadbirga besh-o'n kishi keldi."
+    },
+    {
+      "id": "rng-02",
+      "category": "range",
+      "level": "hard",
+      "input": "Jarayon 10-15 kun davom etadi.",
+      "expected": "Jarayon o'ndan o'n beshgacha kun davom etadi.",
+      "got": "Jarayon o'n-o'n besh kun davom etadi."
+    },
+    {
+      "id": "rng-03",
+      "category": "range",
+      "level": "hard",
+      "input": "Buni 2-3 marta takrorlang.",
+      "expected": "Buni ikkidan uchgacha marta takrorlang.",
+      "got": "Buni ikki-uch marta takrorlang."
+    },
+    {
+      "id": "rng-04",
+      "category": "range",
+      "level": "hard",
+      "input": "Baho 1-5 ball oralig'ida.",
+      "expected": "Baho birdan beshgacha ball oralig'ida.",
+      "got": "Baho bir-besh ball oralig'ida."
+    },
+    {
+      "id": "rng-05",
+      "category": "range",
+      "level": "hard",
+      "input": "Tadbirda 100-200 kishi qatnashdi.",
+      "expected": "Tadbirda yuzdan ikki yuzgacha kishi qatnashdi.",
+      "got": "Tadbirda yuz-ikki yuz kishi qatnashdi."
+    },
+    {
+      "id": "phone-01",
+      "category": "phone",
+      "level": "hard",
+      "input": "Tel: 90 123 45 67.",
+      "expected": "Tel: to'qson bir yuz yigirma uch qirq besh oltmish yetti.",
+      "got": "Tel: to'qson ming yuz yigirma uch qirq besh oltmish yetti."
+    },
+    {
+      "id": "phone-02",
+      "category": "phone",
+      "level": "hard",
+      "input": "Raqam 71 200 30 40.",
+      "expected": "Raqam yetmish bir ikki yuz o'ttiz qirq.",
+      "got": "Raqam yetmish bir ming ikki yuz o'ttiz qirq."
+    },
+    {
+      "id": "phone-03",
+      "category": "phone",
+      "level": "hard",
+      "input": "Aloqa: 33 777 88 99.",
+      "expected": "Aloqa: o'ttiz uch yetti yuz yetmish yetti sakson sakkiz to'qson to'qqiz.",
+      "got": "Aloqa: o'ttiz uch ming yetti yuz yetmish yetti sakson sakkiz to'qson to'qqiz."
+    }
+  ]
+}
